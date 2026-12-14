@@ -47,7 +47,7 @@ jobs:
           submodules: recursive
 
       - name: Install Rust 1.98.0
-        uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # supports toolchain input
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # supports toolchain input
         with:
           toolchain: 1.98.0
 
@@ -242,7 +242,7 @@ jobs:
           submodules: recursive
 
       - name: Install Rust 1.98.0
-        uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # supports toolchain input
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # supports toolchain input
         with:
           toolchain: 1.98.0
 
@@ -743,7 +743,7 @@ jobs:
           'hasCertificate=true' >> $env:GITHUB_OUTPUT
 
       - name: Install Rust 1.98.0
-        uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # supports toolchain input
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # supports toolchain input
         with:
           toolchain: 1.98.0
 
@@ -882,7 +882,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Install Rust 1.98.0
-        uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # supports toolchain input
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # supports toolchain input
         with:
           toolchain: 1.98.0
           components: rustfmt, clippy
@@ -935,7 +935,7 @@ jobs:
           submodules: recursive
 
       - name: Install Rust 1.98.0
-        uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # supports toolchain input
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # supports toolchain input
         with:
           toolchain: 1.98.0
 
@@ -994,7 +994,7 @@ jobs:
           submodules: recursive
 
       - name: Install Rust 1.98.0
-        uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc # supports toolchain input
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # supports toolchain input
         with:
           toolchain: 1.98.0
 
